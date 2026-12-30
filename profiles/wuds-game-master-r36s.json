@@ -1,0 +1,16 @@
+{
+  "device": "WUDS Game Master R36S (clear purple, RK3326, 1 GB)",
+  "base": "sauce panel2",
+  "buttons": {
+    "DPAD-UP": [1, 12], "DPAD-DOWN": [1, 13], "DPAD-LEFT": [1, 14], "DPAD-RIGHT": [1, 15],
+    "BTN-A": [1, 2], "BTN-B": [1, 5], "BTN-X": [1, 6], "BTN-Y": [1, 7],
+    "BTN_SELECT": [3, 9], "BTN_START": [3, 12], "BTN_F": [2, 4],
+    "BTN_TL": [2, 6], "BTN_TL2": [3, 10], "BTN_TR": [2, 7], "BTN_TR2": [3, 15],
+    "BTN_THUMBL": [2, 2], "BTN_THUMBR": [2, 3]
+  },
+  "volume": {"VOL-UP": [2, 0], "VOL-DOWN": [2, 1]},
+  "stick_select": {"a": [3, 11], "b": [3, 8], "en": [3, 13]},
+  "default_stick_order": true,
+  "charger_detect": [0, 11],
+  "light": {"pin": [2, 13], "high": "red", "low": "blue"}
+}
